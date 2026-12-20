@@ -249,12 +249,14 @@ http://127.0.0.1:5000
 
 ## How to Use
 
-1. Upload a clothing or outfit image.
+1. Upload, paste, or capture a clothing or outfit image (or pick one of the catalog samples).
 2. Select the relevant fashion category.
-3. Adjust the minimum similarity threshold.
-4. Click **Analyze Style**.
-5. View the recommended products and similarity scores.
-6. Read the AI-generated fashion analysis, if OpenAI is configured.
+3. Adjust the minimum similarity threshold and the number of results.
+4. Click **Find similar styles**.
+5. View the recommended products, ranked with similarity scores. Matches appear as soon as the search finishes.
+6. Read the AI stylist's notes, which stream in afterwards if OpenAI is configured.
+
+Use **Clear** to reset the image, filters, and results.
 
 ## Model Details
 
